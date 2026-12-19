@@ -1,0 +1,14 @@
+﻿PROFESSIONAL SUMMARY
+Entry-level Machine Learning Engineer interested in artificial intelligence, deep learning and NLP applications.
+
+TECHNICAL SKILLS
+Python, Machine Learning, Deep Learning, NLP, Scikit-learn, PyTorch, Pandas, NumPy, SQL, Statistics, Git, GitHub, Data Analysis, Data Visualization, Problem Solving.
+
+PROJECTS
+1. Customer Churn Prediction
+Built a machine learning classification model using Scikit-learn.
+Performed data preprocessing, feature engineering and model evaluation.
+
+2. Sentiment Analysis
+Developed an NLP application using Python and PyTorch.
+Processed text data and evaluated model performance.

@@ -1,0 +1,13 @@
+﻿PROFESSIONAL SUMMARY
+Data Analyst with experience in data cleaning, analysis and visualization through academic projects.
+
+TECHNICAL SKILLS
+Python, SQL, Excel, Pandas, NumPy, Matplotlib, Seaborn, Power BI, Statistics, Data Analysis, Data Visualization.
+
+PROJECTS
+1. Sales Data Analysis
+Analyzed sales datasets using Python and Pandas.
+Created visualizations using Matplotlib and Seaborn to identify business trends.
+
+2. Customer Dashboard
+Developed an interactive Power BI dashboard to present business performance and sales insights.

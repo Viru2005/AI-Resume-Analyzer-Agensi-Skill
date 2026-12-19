@@ -1,0 +1,13 @@
+﻿PROFESSIONAL SUMMARY
+Python Developer with knowledge of Python programming, OOP and backend development.
+
+TECHNICAL SKILLS
+Python, Django, Flask, SQL, PostgreSQL, Git, GitHub, REST API, Data Structures and Algorithms.
+
+PROJECTS
+1. Library Management System
+Developed a library management application using Python, Flask and SQL.
+Implemented book management, user authentication and database operations.
+
+2. Expense Tracker
+Created a Python application to track expenses and generate monthly summaries.

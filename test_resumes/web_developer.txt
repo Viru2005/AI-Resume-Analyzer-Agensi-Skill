@@ -1,0 +1,13 @@
+﻿PROFESSIONAL SUMMARY
+Web Developer with knowledge of frontend and backend application development.
+
+TECHNICAL SKILLS
+HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, SQL, Git, GitHub, REST API, Python.
+
+PROJECTS
+1. E-commerce Website
+Built a responsive e-commerce website using React and Node.js.
+Implemented product listings, user authentication and shopping cart functionality.
+
+2. Task Management Application
+Created a task management application with a backend API and database integration.
